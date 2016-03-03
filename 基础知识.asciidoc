@@ -10,6 +10,17 @@
 
 5.  swift BOOL 是个枚举只有两个参数：true false
 
-6. 
-  
+6.  swift1.0 Anyobject   swift2.0 NSObject
 
+7.  let array ：[Int] = [1,2,3]
+
+8.  let dic : [Int:Dictionary] = [1:"a",2:"b"]
+
+9.  元组是OC中没有数据类型，元组中的值数据类型可以不一样
+    let yunazu = ("aaa",1)
+    yuanzu.0
+
+10.  do..while 1.0  repeat..while 2.0
+
+11.  
+  
