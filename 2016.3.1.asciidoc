@@ -1,0 +1,15 @@
+1. `_` 在swift 中一般都是代表省略的意思。
+
+2. `??` 是快速判断有没有值
+
+3.  对于新建页面还是选择用scrollView, 用tableview复用会产生比较麻烦的问题
+
+4.  let 常量 var 变量
+    var a ：String = ?
+    var a = String()
+
+5.  swift BOOL 是个枚举只有两个参数：true false
+
+6. 
+  
+
